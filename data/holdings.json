@@ -10,9 +10,9 @@
     "public RPC, and what would make it so."
   ],
   "source": "https://www.stockify.finance/indices/0x4e2e072c38735bd0b9374f429cf0ae1c07412450",
-  "readAt": "2026-12-17T14:35:43.005Z",
-  "paidToHoldersUsd": 777,
-  "feesCollectedUsd": 521,
+  "readAt": "2026-12-17T19:17:55.785Z",
+  "paidToHoldersUsd": 791,
+  "feesCollectedUsd": 537,
   "feesCollectedToken": "0.3612 ETH",
   "roundsPaid": 78,
   "walletPayments": 6028,
@@ -80,5 +80,5 @@
       "verified": false
     }
   ],
-  "verifiedAt": "2026-12-17T14:35:48.038Z"
+  "verifiedAt": "2026-12-17T19:18:01.033Z"
 }
