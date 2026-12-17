@@ -10,75 +10,57 @@
     "public RPC, and what would make it so."
   ],
   "source": "https://www.stockify.finance/indices/0x4e2e072c38735bd0b9374f429cf0ae1c07412450",
-  "readAt": "2026-12-17T00:54:04.435Z",
-  "paidToHoldersUsd": 761,
-  "feesCollectedUsd": 495,
-  "feesCollectedToken": "0.3612 ETH",
-  "roundsPaid": 78,
-  "walletPayments": 6028,
+  "readAt": "2026-12-17T07:10:19.302Z",
+  "paidToHoldersUsd": null,
+  "feesCollectedUsd": null,
+  "feesCollectedToken": "could not be read",
+  "roundsPaid": null,
+  "walletPayments": null,
   "holderSharePct": null,
   "whatItHolds": "6 names, fixed at creation",
   "holdings": [
     {
       "ticker": "NVDAc",
-      "tokens": 0.6793,
+      "tokens": null,
       "weightPct": 17,
-      "name": null,
-      "address": null,
-      "symbol": null,
-      "decimals": null,
-      "verified": false
+      "name": "nothing paid yet",
+      "address": null
     },
     {
       "ticker": "AAPLc",
-      "tokens": 0.3962,
+      "tokens": null,
       "weightPct": 17,
-      "name": null,
-      "address": null,
-      "symbol": null,
-      "decimals": null,
-      "verified": false
+      "name": "nothing paid yet",
+      "address": null
     },
     {
       "ticker": "GOOGLc",
-      "tokens": 0.4183,
+      "tokens": null,
       "weightPct": 17,
-      "name": null,
-      "address": null,
-      "symbol": null,
-      "decimals": null,
-      "verified": false
+      "name": "nothing paid yet",
+      "address": null
     },
     {
       "ticker": "AMZNc",
-      "tokens": 0.5758,
+      "tokens": null,
       "weightPct": 17,
-      "name": null,
-      "address": null,
-      "symbol": null,
-      "decimals": null,
-      "verified": false
+      "name": "nothing paid yet",
+      "address": null
     },
     {
       "ticker": "SPCXc",
-      "tokens": 0.9671,
+      "tokens": null,
       "weightPct": 17,
-      "name": null,
-      "address": null,
-      "symbol": null,
-      "decimals": null,
-      "verified": false
+      "name": "nothing paid yet",
+      "address": null
     },
     {
       "ticker": "TSLAc",
-      "tokens": 0.4112,
+      "tokens": null,
       "weightPct": 17,
-      "name": null,
-      "address": null,
-      "symbol": null,
-      "decimals": null,
-      "verified": false
+      "name": "nothing paid yet",
+      "address": null
     }
   ],
-  "verifiedAt": "2026-12-17T00:54:09.188Z"
+  "verifiedAt": "2026-12-17T07:10:19.346Z"
 }
